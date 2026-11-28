@@ -2,7 +2,7 @@
   import DashboardBlockWrapper from "./DashboardBlockWrapper.svelte";
 </script>
   
-<div class="d-block-stat">
+<div class="d-block-sprint">
   <DashboardBlockWrapper>
     {#snippet header()}
       Статистика по проекту
@@ -14,7 +14,7 @@
 </div>
 
 <style lang="postcss">
-.d-block-stat {
-  grid-area: stat;
+.d-block-sprint {
+  grid-area: sprint;
 }
 </style>

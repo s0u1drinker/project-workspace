@@ -1,6 +1,6 @@
 <script lang="ts">
   import {
-    DashboardBlockStat,
+    DashboardBlockSprint,
     DashboardBlockNearestTasks,
     DashboardBlockLastChanges,
     DashboardBlockProjects
@@ -8,7 +8,7 @@
 </script>
 
 <div class="d-grid">
-  <DashboardBlockStat />
+  <DashboardBlockSprint />
   <DashboardBlockNearestTasks />
   <DashboardBlockLastChanges />
   <DashboardBlockProjects />
@@ -20,7 +20,7 @@
   gap: var(--app-padding);
   grid-template-columns: repeat(3, minmax(0, 1fr));
   grid-template-areas:
-    "stat stat stat"
+    "sprint sprint sprint"
     "tasks events projects";
   align-items: stretch;
   margin-top: calc(var(--app-padding) * 2);
