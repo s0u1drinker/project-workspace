@@ -46,10 +46,10 @@ export const tasks = $state<ITask[]>([
 ]);
 
 /** Количество задач. */
-export const tasksCount = $derived(tasks.length);
+export const getTasksCount = () => tasks.length;
 
 /** Количество срочных задач. */
-export const tasksUrgent = $derived(tasks.filter((task) => task.urgent).length);
+export const getTasksUrgent = () => tasks.filter((task) => task.urgent).length;
 
 /**
  * Количество задач с определённым статусом.

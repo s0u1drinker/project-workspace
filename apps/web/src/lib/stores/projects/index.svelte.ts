@@ -22,4 +22,4 @@ export const projects = $state<IProject[]>([
 ]);
 
 /** Количество проектов. */
-export const projectsCount = $derived(projects.length);
+export const projectsCount = () => projects.length;
