@@ -22,6 +22,10 @@
     &__content {
       padding: var(--app-padding);
       flex: 1;
+      background: 
+        conic-gradient(from 45deg at 75% 75%, 
+          var(--color-primary-30-tr) 121deg, var(--color-primary-10-tr) 0% 50%, 
+          var(--color-primary-5-tr) 0% calc(180deg + 121deg), var(--color-primary-15-tr) 0%);
     }
   }
 </style>
