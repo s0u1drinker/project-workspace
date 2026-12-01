@@ -17,12 +17,18 @@
   flex-direction: var(--header-direction);
   align-items: var(--header-align);
   padding: var(--app-padding);
+  height: var(--header-height);
+  box-shadow: var(--shadow);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
 
   @media (--viewport-sm) {
     --header-direction: row;
     --header-align: center;
 
-     @mixin glass;
+    @mixin glass;
   }
 }
 </style>

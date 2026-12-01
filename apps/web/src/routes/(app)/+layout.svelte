@@ -15,11 +15,19 @@
 
 <style lang="postcss">
   .app-layout {
+    --header-height: auto;
+
     min-height: 100dvh;
     display: flex;
     flex-direction: column;
+    position: relative;
+
+    @media (--viewport-sm) {
+      --header-height: 80px;
+    }
 
     &__content {
+      margin-top: var(--header-height);
       padding: var(--app-padding);
       flex: 1;
       background: 
