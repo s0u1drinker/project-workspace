@@ -5,4 +5,5 @@ export interface IProject {
   description: string;
   icon: TIconName;
   name: string;
+  idCurrentSprint: string;
 }
