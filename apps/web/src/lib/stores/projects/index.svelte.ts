@@ -26,3 +26,14 @@ export const projects = $state<IProject[]>([
 
 /** Количество проектов. */
 export const projectsCount = () => projects.length;
+
+/**
+ * Возвращает идентификатор текущего спринта в проекте.
+ * @param idProject Идентификатор проекта.
+ * @returns Идентификатор спринта или null.
+ */
+export const getIdCurrentSprintByIdProject = (idProject: string): string | null => {
+  const currentProject = projects.find((project) => project.id === idProject);
+
+  return currentProject ? currentProject.idCurrentSprint : null;
+};

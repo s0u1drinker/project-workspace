@@ -1,10 +1,16 @@
 <script lang="ts">
   import type { IDropdown } from "./Dropdown.types";
 
-  const { items }: IDropdown = $props();
+  let {
+    items,
+    selectedItem = $bindable()
+  }: IDropdown = $props();
 </script>
 
-<select class="dropdown">
+<select
+  class="dropdown"
+  bind:value={selectedItem}
+>
   {#each items as item (item.value)}
     <option value={item.value}>{ item.title }</option>
   {/each}

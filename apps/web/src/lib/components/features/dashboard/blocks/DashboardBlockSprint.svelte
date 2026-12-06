@@ -1,20 +1,24 @@
 <script lang="ts">
   import { Dropdown } from "$components/ui";
   import DashboardBlockWrapper from "./DashboardBlockWrapper.svelte";
-  import { projects, getSprintStatById } from "$stores";
+  import { projects, getSprintStatById, getIdCurrentSprintByIdProject } from "$stores";
 
-  const idSprint = $state('1');
-  const sprintStat = $derived(getSprintStatById(idSprint));
   const projectsList = $derived(projects.map((project) => ({
     title: project.name,
     value: project.id
   })));
+  let idProject = $derived(projectsList[0].value);
+  const idSprint = $derived(getIdCurrentSprintByIdProject(idProject));
+  const sprintStat = $derived(idSprint && getSprintStatById(idSprint));
 </script>
   
 <DashboardBlockWrapper className="d-block_sprint">
   {#snippet header()}
     Спринт по проекту
-    <Dropdown items={projectsList} />
+    <Dropdown
+      items={projectsList}
+      bind:selectedItem={idProject}
+    />
   {/snippet}
   {#snippet body()}
     {#if sprintStat}

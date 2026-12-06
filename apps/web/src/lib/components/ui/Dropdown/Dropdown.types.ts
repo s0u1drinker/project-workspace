@@ -5,4 +5,5 @@ interface IDropdownItem {
 
 export interface IDropdown {
   items: IDropdownItem[];
+  selectedItem: string;
 }
