@@ -20,7 +20,8 @@ export const COMPONENT = {
   },
   CLASS: {
     input: 'input',
-    card: 'card'
+    card: 'card',
+    button: 'button'
   }
 } as const;
 
