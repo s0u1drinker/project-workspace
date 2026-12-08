@@ -21,7 +21,8 @@ export const COMPONENT = {
   CLASS: {
     input: 'input',
     card: 'card',
-    button: 'button'
+    button: 'button',
+    logo: 'logo'
   }
 } as const;
 

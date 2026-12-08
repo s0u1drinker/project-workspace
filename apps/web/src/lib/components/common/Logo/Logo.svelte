@@ -1,24 +1,26 @@
 <script lang="ts">
-  import { APP_NAME, ICON_MAP } from "$constants";
+  import { resolve } from '$app/paths';
+  import { APP_NAME, ICON_MAP, COMPONENT, NAVIGATION } from "$constants";
   import { Icon } from '$components';
   import type { ILogo } from "./Logo.types";
 
   const { size }: ILogo = $props();
-
-  const classSize = $derived(size && `logo_${size}`);
-
+  const classSize = $derived(size && `${COMPONENT.CLASS.logo}_${size}`);
   const logoText = $derived(APP_NAME.split('s'));
 </script>
 
-<div class={[ 'logo', classSize ]}>
+<a
+  href={resolve(NAVIGATION.index.path)}
+  class={[ COMPONENT.CLASS.logo, classSize ]}
+>
   {logoText[0]}
   <Icon
     class="logo__icon"
-    icon={ICON_MAP.local('logo')}
+    icon={ICON_MAP.local(COMPONENT.CLASS.logo)}
     size="1.5rem"
   />
   {logoText[1]}
-</div>
+</a>
 
 <style lang="postcss">
 .logo {
