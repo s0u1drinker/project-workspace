@@ -30,6 +30,17 @@
   font-size: var(--logo-size);
   display: flex;
   align-items: center;
+  color: var(--color-text);
+  transition: color var(--transition-base);
+
+  @mixin hover {
+    text-decoration: none;
+    color: var(--color-svelte);
+  }
+
+  &:visited {
+    color: var(--color-text);
+  }
 
   &_sm {
     --logo-size: 1rem;
