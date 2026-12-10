@@ -14,7 +14,7 @@
   
 <DashboardBlockWrapper className="d-block_sprint">
   {#snippet header()}
-    Спринт по проекту
+    <h2>Спринт по проекту</h2>
     <Dropdown
       items={projectsList}
       bind:selectedItem={idProject}

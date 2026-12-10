@@ -25,5 +25,11 @@
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   background-color: var(--color-white);
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
 }
 </style>
