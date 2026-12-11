@@ -9,12 +9,16 @@
   
 <DashboardBlockWrapper className="d-block_list">
   {#snippet header()}
-    <Icon icon={props.icon} />
-    <h3>{ props.headerText }</h3>
-    <a
-      href={resolve(props.link)}
-      class="d-block-link"
-    >{props.linkText} &rarr;</a>
+    <div class="d-block_list__header-text">
+      <Icon icon={props.icon} />
+      <h3>{ props.headerText }</h3>
+    </div>
+    <div class="d-block_list__header-link">
+      <a
+        href={resolve(props.link)}
+        class="d-block-link"
+      >{props.linkText} &rarr;</a>
+    </div>
   {/snippet}
   {#snippet body()}
     {#each props.items as item (item)}
@@ -23,4 +27,12 @@
   {/snippet}
 </DashboardBlockWrapper>
 
-<style lang="postcss"></style>
+<style lang="postcss">
+.d-block_list {
+  &__header-text {
+    display: flex;
+    gap: var(--indent-half);
+    align-items: center;
+  }
+}
+</style>

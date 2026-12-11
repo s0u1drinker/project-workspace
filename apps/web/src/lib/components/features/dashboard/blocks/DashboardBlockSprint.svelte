@@ -14,11 +14,13 @@
   
 <DashboardBlockWrapper className="d-block_sprint">
   {#snippet header()}
-    <h2>Спринт по проекту</h2>
-    <Dropdown
-      items={projectsList}
-      bind:selectedItem={idProject}
-    />
+    <div class="d-block_sprint__header">
+      <h2>Спринт по проекту</h2>
+      <Dropdown
+        items={projectsList}
+        bind:selectedItem={idProject}
+      />
+    </div>
   {/snippet}
   {#snippet body()}
     {#if sprintStat}
@@ -36,5 +38,13 @@
 <style lang="postcss">
 :global(.d-block_sprint) {
   grid-area: sprint;
+}
+
+.d-block_sprint {
+  &__header {
+    display: flex;
+    gap: var(--indent);
+    align-items: center;
+  }
 }
 </style>
