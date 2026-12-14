@@ -12,6 +12,6 @@ export interface IDashboardBlockList {
   headerText: string;
   link: TPath;
   linkText: string;
-  items: any[];
-  listItem: Snippet<[any]>;
+  items: unknown[];
+  listItem: Snippet<[unknown]>;
 }
