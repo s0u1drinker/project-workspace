@@ -20,8 +20,10 @@
 
 <style lang="postcss">
 .d-block {
+  --block-padding: var(--app-padding);
+
   border: var(--border-thick) var(--color-black);
-  padding: var(--app-padding);
+  padding: var(--block-padding);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   background-color: var(--color-white);
@@ -30,6 +32,10 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+  }
+
+  &__body {
+    margin-top: var(--block-padding);
   }
 }
 </style>
