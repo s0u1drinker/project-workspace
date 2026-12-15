@@ -9,9 +9,9 @@
   
 <DashboardBlockWrapper className="d-block_list">
   {#snippet header()}
-    <div class="d-block_list__header-text">
-      <Icon icon={props.icon} />
-      <h3>{ props.headerText }</h3>
+    <div class="d-block_list__header-text-wrapper">
+      <Icon icon={props.icon} size="1.25rem" />
+      <h3 class="d-block_list__header-text">{ props.headerText }</h3>
     </div>
     <div class="d-block_list__header-link">
       <a
@@ -29,10 +29,14 @@
 
 <style lang="postcss">
 .d-block_list {
-  &__header-text {
+  &__header-text-wrapper {
     display: flex;
     gap: var(--indent-half);
     align-items: center;
+  }
+
+  &__header-text {
+    line-height: 1;
   }
 }
 </style>
