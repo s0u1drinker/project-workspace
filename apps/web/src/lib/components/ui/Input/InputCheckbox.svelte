@@ -26,5 +26,25 @@
 </label>
 
 <style lang="postcss">
-  @import './Input.postcss';
+@import './Input.postcss';
+
+.input_checkbox {
+  display: inline-grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: var(--indent-half);
+  cursor: pointer;
+  user-select: none;
+  width: fit-content;
+
+  &__checkbox {
+    --checkbox-size: 1.125rem;
+
+    width: var(--checkbox-size);
+    height: var(--checkbox-size);
+    cursor: inherit;
+
+    @mixin focus;
+  }
+}
 </style>

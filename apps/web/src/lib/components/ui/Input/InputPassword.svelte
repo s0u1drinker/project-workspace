@@ -38,5 +38,9 @@
 </InputWrapper>
 
 <style lang="postcss">
-  @import './Input.postcss';
+@import './Input.postcss';
+
+:global(.input_password) {
+  padding-right: var(--input-padding);
+}
 </style>
