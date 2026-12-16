@@ -34,6 +34,7 @@ export const ORIENT_MAP = {
 export const FORM_LABEL = {
   login: 'Логин',
   password: 'Пароль',
+  repeatPassword: 'Повторите пароль',
   remember: 'Запомнить меня'
 } as const;
 

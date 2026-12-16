@@ -18,7 +18,7 @@
     {#snippet body()}
       <FieldLogin bind:value={username} />
       <FieldPassword bind:value={password} />
-      <FieldPassword bind:value={repeatPassword} />
+      <FieldPassword bind:value={repeatPassword} labelRepeatPassword />
     {/snippet}
 
     {#snippet message()}

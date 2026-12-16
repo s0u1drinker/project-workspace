@@ -1,13 +1,17 @@
 <script lang="ts">
   import { Field, InputPassword } from "$components";
   import { FORM_LABEL } from "$lib/constants";
-  import type { TFieldBase } from "./field.types";
+  import type { TFieldPassword } from "./field.types";
 
-  let { value = $bindable() }: TFieldBase = $props();
+  let {
+    value = $bindable(),
+    labelRepeatPassword = false
+  }: TFieldPassword = $props();
+  const label = $derived(labelRepeatPassword ? FORM_LABEL.repeatPassword : FORM_LABEL.password);
 </script>
 
 <Field tag="label">
-  <span>{ FORM_LABEL.password }</span>
+  <span>{ label }</span>
   <InputPassword
     bind:value={value}
   />
