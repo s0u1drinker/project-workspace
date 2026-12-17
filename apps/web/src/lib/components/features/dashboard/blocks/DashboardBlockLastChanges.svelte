@@ -16,7 +16,7 @@
   <DashboardBlockList
     headerText='Последние изменения'
     icon='local:stats'
-    link='/'
+    link='/events'
     linkText='Все события'
     items={events}
     listItem={eventItem}

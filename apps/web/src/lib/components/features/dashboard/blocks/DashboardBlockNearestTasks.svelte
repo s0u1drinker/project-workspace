@@ -15,7 +15,7 @@
   <DashboardBlockList
     headerText='Ближайшие задачи'
     icon='local:tasks'
-    link='/'
+    link='/tasks'
     linkText='Все задачи'
     items={tasks}
     listItem={taskItem}

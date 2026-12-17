@@ -15,7 +15,7 @@
   <DashboardBlockList
     headerText='Мои проекты'
     icon='local:projects'
-    link='/'
+    link='/projects'
     linkText='Все проекты'
     items={projects}
     listItem={projectItem}
