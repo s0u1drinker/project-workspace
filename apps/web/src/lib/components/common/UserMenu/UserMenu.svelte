@@ -1,5 +1,7 @@
 <script lang="ts">
-  import { UserIdentity, UserNavigation, Separator } from '$components';
+  import { UserIdentity } from '$components/common/UserIdentity';
+  import { UserNavigation } from '$components/common/UserNavigation';
+  import { Separator } from '$components/ui';
 
   let userMenu: HTMLDivElement;
 

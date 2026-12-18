@@ -1,7 +1,7 @@
 <script lang="ts">
   import { goto } from '$app/navigation';
   import { resolve } from '$app/paths';
-  import { Button } from '$components';
+  import { Button } from '$components/ui';
   import { APP_API, PATH_NAME, HTTP_METHOD, BUTTON_TEXT, ICON_MAP } from '$constants';
 
   const logout = async () => {

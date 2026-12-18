@@ -1,5 +1,6 @@
 <script lang="ts">
-  import { Field, InputPassword } from "$components";
+  import { Field } from "$components/common";
+  import { InputPassword } from "$components/ui";
   import { FORM_LABEL } from "$lib/constants";
   import type { TFieldPassword } from "./field.types";
 

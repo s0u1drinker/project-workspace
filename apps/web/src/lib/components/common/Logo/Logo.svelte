@@ -1,7 +1,7 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
   import { APP_NAME, ICON_MAP, COMPONENT, NAVIGATION } from "$constants";
-  import { Icon } from '$components';
+  import { Icon } from '$components/ui';
   import type { ILogo } from "./Logo.types";
 
   const { size }: ILogo = $props();

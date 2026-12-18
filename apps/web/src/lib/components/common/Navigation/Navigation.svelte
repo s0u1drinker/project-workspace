@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
   import { resolve } from '$app/paths';
-  import { Icon } from '$components';
+  import { Icon } from '$components/ui';
   import {
     NAVIGATION,
     NAV_LINK_CLASS,

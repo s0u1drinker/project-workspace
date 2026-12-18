@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Icon } from "$components";
+  import { Icon } from "$components/ui/Icon";
   import { COMPONENT, BUTTON_CLASS, BUTTON_VARIANT_DEFAULT, BUTTON_COLOR_PRIMARY } from '$constants';
   import type { IButton } from "./Button.types";
 

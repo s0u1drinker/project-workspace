@@ -1,5 +1,6 @@
 <script lang="ts">
-  import { Field, InputText } from "$components";
+  import { Field } from "$components/common";
+  import { InputText } from "$components/ui";
   import { FORM_LABEL, INPUT_PLACEHOLDER } from "$lib/constants";
   import type { TFieldBase } from "./field.types";
 

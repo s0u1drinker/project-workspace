@@ -1,7 +1,8 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
   import { page } from '$app/state';
-  import { Icon, ButtonLogout } from '$components';
+  import { Icon } from '$components/ui';
+  import { ButtonLogout } from '$components/features';
   import { ARIA_LABEL, USER_NAVIGATION, ARIA_CURRENT_PAGE } from "$constants";
   import type { IUserNavigation } from './UserNavigation.types';
 

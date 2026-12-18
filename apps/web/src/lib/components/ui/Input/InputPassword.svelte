@@ -1,6 +1,7 @@
 <script lang="ts">
   import { INPUT_PLACEHOLDER, ICON_MAP, INPUT_TYPE } from "$lib/constants";
-  import { Button, InputWrapper } from '$components';
+  import { Button } from '$components/ui';
+  import InputWrapper from "./InputWrapper.svelte";
   import type { TIconName } from "$lib/types";
   import type { IInputPassword } from "./Input.types";
 
