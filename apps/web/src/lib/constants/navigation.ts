@@ -18,8 +18,8 @@ export const NAVIGATION = {
     icon: ICON_MAP.local('projects')
   },
   workspace: {
-    path: '/workspace',
-    title: 'Задачи',
+    path: '/dashboard',
+    title: 'Панель задач',
     icon: ICON_MAP.local('tasks')
   }
 } as const satisfies TNavigation;
