@@ -9,7 +9,10 @@ const config = {
     alias: {
       $components: './src/lib/components',
       $constants: './src/lib/constants',
-      $stores: './src/lib/stores'
+      $stores: './src/lib/stores',
+      $ui: './src/lib/components/ui',
+      $common: './src/lib/components/common',
+      $features: './src/lib/components/features'
     }
   }
 };
