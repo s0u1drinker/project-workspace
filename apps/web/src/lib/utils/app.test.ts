@@ -1,5 +1,5 @@
 import { showComponentWarning } from './app';
-import { COMPONENT, ICON_ERRORS, NONAME, NO_MESSAGE_TEXT } from '$lib/constants';
+import { COMPONENT, ICON_ERRORS, NONAME, NO_MESSAGE_TEXT } from '$constants';
 import type { MockInstance } from 'vitest';
 
 describe('Функция showComponentWarning:', () => {

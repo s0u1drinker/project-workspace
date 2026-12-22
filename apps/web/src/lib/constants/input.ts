@@ -1,4 +1,4 @@
-import type { TInputTypeMap } from '$lib/components/ui/Input';
+import type { TInputTypeMap } from '$ui/Input';
 
 /** Список типов Input. */
 export const INPUT_TYPE = {

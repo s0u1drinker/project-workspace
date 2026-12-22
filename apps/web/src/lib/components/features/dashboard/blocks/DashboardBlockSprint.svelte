@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Dropdown } from "$components/ui";
+  import { Dropdown } from "$ui";
   import DashboardBlockWrapper from "./DashboardBlockWrapper.svelte";
   import { projects, getSprintStatById, getIdCurrentSprintByIdProject } from "$stores";
 

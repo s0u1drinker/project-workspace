@@ -1,5 +1,5 @@
 import { redirect } from '@sveltejs/kit';
-import { PATH_NAME, APP_COOKIES, NAVIGATION } from '$lib/constants';
+import { PATH_NAME, APP_COOKIES, NAVIGATION } from '$constants';
 import type { Handle } from '@sveltejs/kit';
 
 export const handle: Handle = async ({ event, resolve }) => {

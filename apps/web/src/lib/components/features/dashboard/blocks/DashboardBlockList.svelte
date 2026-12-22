@@ -1,6 +1,6 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { Icon } from '$components/ui';
+  import { Icon } from '$ui';
   import DashboardBlockWrapper from "./DashboardBlockWrapper.svelte";
   import type { IDashboardBlockList } from './../types';
 

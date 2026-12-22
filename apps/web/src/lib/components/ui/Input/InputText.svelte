@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { INPUT_PLACEHOLDER } from "$lib/constants";
+  import { INPUT_PLACEHOLDER } from "$constants";
   import InputWrapper from "./InputWrapper.svelte";
   import type { IInputText } from "./Input.types";
 

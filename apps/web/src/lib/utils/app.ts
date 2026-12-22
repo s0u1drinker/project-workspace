@@ -1,4 +1,4 @@
-import { NONAME, NO_MESSAGE_TEXT } from '$lib/constants';
+import { NONAME, NO_MESSAGE_TEXT } from '$constants';
 
 /**
  * Выводит в консоль предупреждение с именем компонента.

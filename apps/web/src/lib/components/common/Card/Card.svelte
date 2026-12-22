@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { COMPONENT } from "$lib/constants";
+  import { COMPONENT } from "$constants";
   import type { ICard } from "./Card.types";
 
   const { children, variant }: ICard = $props();

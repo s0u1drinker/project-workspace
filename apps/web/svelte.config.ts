@@ -12,7 +12,8 @@ const config = {
       $stores: './src/lib/stores',
       $ui: './src/lib/components/ui',
       $common: './src/lib/components/common',
-      $features: './src/lib/components/features'
+      $features: './src/lib/components/features',
+      $layout: './src/lib/components/layout'
     }
   }
 };

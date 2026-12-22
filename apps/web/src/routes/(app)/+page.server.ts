@@ -1,4 +1,4 @@
-import { GREETINGS, MESSAGES } from '$components/features/dashboard';
+import { GREETINGS, MESSAGES } from '$features/dashboard/constants';
 import { getRandomItemFromArray } from '$lib/utils';
 import type { PageServerLoad } from './$types';
 

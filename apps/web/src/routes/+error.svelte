@@ -1,6 +1,6 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { APP_NAME, APP_ERROR, DEFAULT_ERROR_TITLE, DEFAULT_ERROR_MESSAGE } from '$lib/constants';
+  import { APP_NAME, APP_ERROR, DEFAULT_ERROR_TITLE, DEFAULT_ERROR_MESSAGE } from '$constants';
 
   let pageStatus = page.status as keyof typeof APP_ERROR;
 

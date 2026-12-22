@@ -1,6 +1,6 @@
 <script lang="ts">
   import IconifyIcon from '@iconify/svelte';
-  import { ICON_DEFAULT_SIZE } from '$lib/constants';
+  import { ICON_DEFAULT_SIZE } from '$constants';
   import { getIconData, isIconLocal, isValidIconName } from '$lib/utils';
   import type { TIcon } from './Icon.types';
   

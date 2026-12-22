@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Icon } from '$components';
+  import { Icon } from '$ui';
   import { AVATAR_REPLACE, ICON_MAP } from '$constants'; 
   import type { IAvatar } from "./Avatar.types";
 

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { ORIENT_MAP } from "$lib/constants";
+  import { ORIENT_MAP } from "$constants";
   import type { IField } from "./Field.types";
 
   const {

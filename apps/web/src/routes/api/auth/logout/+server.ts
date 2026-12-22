@@ -1,4 +1,4 @@
-import { APP_COOKIES, NAVIGATION } from '$lib/constants';
+import { APP_COOKIES, NAVIGATION } from '$constants';
 
 export const POST = async ({ cookies }) => {
   cookies.delete(APP_COOKIES.demoAuth, {

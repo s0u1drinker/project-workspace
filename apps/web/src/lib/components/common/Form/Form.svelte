@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { HTTP_METHOD } from "$lib/constants";
+  import { HTTP_METHOD } from "$constants";
   import type { IForm } from "./Form.types";
 
   const { className, method = HTTP_METHOD.GET, action, header, body, message, buttons, extra }: IForm = $props();

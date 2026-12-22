@@ -8,7 +8,7 @@ import type {
   TLocalIcon,
   TIconNameLocal
 } from '$lib/types';
-import type { TIcon, TIconLocal } from '$lib/components/ui/Icon';
+import type { TIcon, TIconLocal } from '$ui/Icon';
 
 const icons: TIconRegistry = {};
 

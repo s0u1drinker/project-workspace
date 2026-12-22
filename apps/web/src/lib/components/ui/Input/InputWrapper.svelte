@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { Icon } from '$components/ui';
-  import { COMPONENT } from '$lib/constants';
+  import { Icon } from '$ui/Icon';
+  import { COMPONENT } from '$constants';
   import type { IInputWrapper } from "./Input.types";
 
   let {
