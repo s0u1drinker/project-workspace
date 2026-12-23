@@ -68,6 +68,7 @@
   --transition-fast: .15s ease;
   --transition-base: .3s ease;
   --transition-slow: .5s ease;
+  --transition-discrete: .15s allow-discrete;
 
   /* Glass */
   --glass-bg: rgba(255, 255, 255, .4);

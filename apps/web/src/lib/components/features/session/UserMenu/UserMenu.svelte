@@ -29,7 +29,9 @@
   left: anchor(inside);
   display: flex;
   flex-direction: column;
-  transition: opacity var(--transition-base), display 0.2s allow-discrete;;
+  transition:
+    opacity var(--transition-base),
+    display var(--transition-discrete);
   opacity: var(--popover-opacity);
   z-index: var(--popover-z-index);
   width: anchor-size(width);
