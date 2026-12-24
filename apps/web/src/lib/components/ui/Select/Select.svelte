@@ -4,13 +4,15 @@
   let {
     options,
     value = $bindable(),
-    placeholder = ''
+    placeholder = '',
+    ...props
   }: ISelect = $props();
 </script>
 
 <select
   class="dropdown"
   bind:value={value}
+  disabled={props.disabled}
 >
   {#if placeholder}
     <option
@@ -31,6 +33,7 @@
 <style lang="postcss">
 .dropdown {
   --dropdown-border-color: var(--color-gray);
+  --dropdown-color-disabled: var(--color-gray);
   --dropdown-padding: var(--indent-three-quarters);
   --dropdown-padding-half: calc(var(--dropdown-padding) / 2);
 
@@ -67,6 +70,12 @@
     transition: rotate var(--transition-base);
   }
 
+  &:disabled {
+    &::picker-icon {
+      stroke: var(--dropdown-color-disabled);
+    }
+  }
+
   &:open {
     border-bottom-left-radius: 0;
     border-bottom-right-radius: 0;
@@ -97,6 +106,10 @@
     &:checked {
       background-color: var(--color-primary-30-tr);
       pointer-events: none;
+    }
+
+    &:disabled {
+      color: var(--dropdown-color-disabled);
     }
 
     @mixin hover {
