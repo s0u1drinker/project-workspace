@@ -21,13 +21,10 @@
 
 <style lang="postcss">
 .user-menu {
-  --popover-opacity: 0;
-  --popover-z-index: -1;
-
+  display: none;
   position-anchor: --anchor-user-button;
   top: anchor(inside);
   left: anchor(inside);
-  display: flex;
   flex-direction: column;
   transition:
     opacity var(--transition-base),
@@ -41,8 +38,7 @@
   box-shadow: var(--shadow-md);
 
   &:popover-open {
-    --popover-opacity: 1;
-    --popover-z-index: 1;
+    display: flex;
   }
 
   :global(.user-identity) {
