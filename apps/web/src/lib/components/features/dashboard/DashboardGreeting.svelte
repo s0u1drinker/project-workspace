@@ -5,11 +5,17 @@
   const message = $derived(page.data.message);
 </script>
 
-{#if greeting}
-  <h1>{ greeting }</h1>
-{/if}
-{#if message}
-  <p>{ message }</p>
-{/if}
+<div class="d-greeting">
+  {#if greeting}
+    <h1>{ greeting }</h1>
+  {/if}
+  {#if message}
+    <p>{ message }</p>
+  {/if}
+</div>
 
-<style lang="postcss"></style>
+<style lang="postcss">
+.d-greeting {
+  text-align: center;
+}
+</style>
