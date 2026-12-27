@@ -29,8 +29,7 @@
   transition:
     opacity var(--transition-base),
     display var(--transition-discrete);
-  opacity: var(--popover-opacity);
-  z-index: var(--popover-z-index);
+  opacity: 0;
   width: anchor-size(width);
   border: 0 none;
   border-radius: var(--radius);
@@ -39,10 +38,18 @@
 
   &:popover-open {
     display: flex;
+    opacity: 1;
   }
 
   :global(.user-identity) {
     color: var(--color-black);
+  }
+}
+
+@starting-style {
+  .user-menu {
+    opacity: 0;
+    display: none;
   }
 }
 </style>

@@ -19,7 +19,6 @@
       <Select
         options={projectsList}
         bind:value={idProject}
-        disabled
       />
     </div>
   {/snippet}
