@@ -10,14 +10,14 @@
 </script>
 
 <select
-  class="dropdown"
+  {...props}
+  class={['dropdown', props.class]}
   bind:value={value}
-  disabled={props.disabled}
 >
   {#if placeholder}
     <option
       class="dropdown__placeholder"
-      value="-1"
+      value=""
       disabled
     >{placeholder}</option>
   {/if}
@@ -38,11 +38,14 @@
   --dropdown-padding-half: calc(var(--dropdown-padding) / 2);
 
   appearance: base-select;
+  color: var(--color-text);
   padding: var(--dropdown-padding);
   border: var(--border) var(--dropdown-border-color);
   border-radius: var(--radius);
   min-width: 11rem;
-  transition: background-color var(--transition-base);
+  transition:
+    background-color var(--transition-base),
+    color var(--transition-base);
 
   @mixin hover {
     background-color: var(--color-primary-15-tr);
@@ -66,14 +69,20 @@
   }
 
   &::picker-icon {
-    content: url("./../../../assets/icons/chevron-down.svg");
+    content: "";
+    inline-size: 1em;
+    block-size: 1em;
+    flex-shrink: 0;
+    color: inherit;
+    background-color: currentColor;
+    mask: url("../../../assets/icons/chevron-down.svg")
+      center / contain no-repeat;
     transition: rotate var(--transition-base);
   }
 
   &:disabled {
-    &::picker-icon {
-      stroke: var(--dropdown-color-disabled);
-    }
+    color: var(--dropdown-color-disabled);
+    cursor: not-allowed;
   }
 
   &:open {
@@ -105,7 +114,6 @@
 
     &:checked {
       background-color: var(--color-primary-30-tr);
-      pointer-events: none;
     }
 
     &:disabled {
