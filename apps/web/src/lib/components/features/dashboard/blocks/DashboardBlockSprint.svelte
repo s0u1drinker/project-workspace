@@ -1,5 +1,6 @@
 <script lang="ts">
   import { Select } from "$ui";
+  import { TextBlock } from '$common';
   import DashboardBlockWrapper from "./DashboardBlockWrapper.svelte";
   import { projects, getSprintStatById, getIdCurrentSprintByIdProject } from "$stores";
 
@@ -23,15 +24,17 @@
     </div>
   {/snippet}
   {#snippet body()}
-    {#if sprintStat}
-      <div>{ sprintStat.tasksCount }</div>
-      <div>{ sprintStat.daysToDeadline }</div>
-      <div>{ sprintStat.percentComplete }</div>
-      <div>{ sprintStat.myTasksCount }</div>
-      <div>{ sprintStat.myTasksCompleteCount }</div>
-    {:else}
-      <div>Нет данных о спринте</div>
-    {/if}
+    <div class="d-block_sprint__body">
+      {#if sprintStat}
+        <TextBlock text='Всего задач' value={sprintStat.tasksCount} />
+        <TextBlock text='Дней до окончания' value={sprintStat.daysToDeadline} icon='local:calendar' />
+        <div>{ sprintStat.percentComplete }</div>
+        <TextBlock text='Мои задачи' value={sprintStat.myTasksCount} />
+        <TextBlock text='Из них выполнено' value={sprintStat.myTasksCompleteCount} />
+      {:else}
+        <span class="d-block_sprint__no-data">Нет данных о спринте</span>
+      {/if}
+    </div>
   {/snippet}
 </DashboardBlockWrapper>
 
@@ -45,6 +48,17 @@
     display: flex;
     gap: var(--indent);
     align-items: center;
+  }
+
+  &__body {
+    display: flex;
+    gap: var(--indent);
+    justify-content: space-between;
+  }
+
+  &__no-data {
+    font-weight: bold;
+    font-size: 1.25rem;
   }
 }
 </style>

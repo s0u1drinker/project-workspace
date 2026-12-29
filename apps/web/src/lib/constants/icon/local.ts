@@ -13,5 +13,6 @@ export const LOCAL_ICONS = [
   'tasks',
   'user-avatar',
   'user',
-  'warning'
+  'warning',
+  'calendar'
 ] as const;
