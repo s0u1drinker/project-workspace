@@ -26,6 +26,13 @@ export const COMPONENT = {
   }
 } as const;
 
+export const POSITION = {
+  top: 'top',
+  bottom: 'bottom',
+  left: 'left',
+  right: 'right'
+} as const;
+
 export const ORIENT_MAP = {
   horizontal: 'horizontal',
   vertical: 'vertical'
