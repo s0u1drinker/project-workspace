@@ -32,7 +32,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--block-padding);
+  gap: calc(var(--block-padding) / 2);
   padding: var(--block-padding);
 
   &_reversed {
@@ -40,7 +40,6 @@
   }
 
   &__text {
-    font-weight: bold;
     color: var(--color-text-secondary);
     display: flex;
     align-items: center;
@@ -49,6 +48,8 @@
 
   &__value {
     font-size: 2rem;
+    line-height: 1;
+    font-weight: bold;
   }
 }
 </style>
