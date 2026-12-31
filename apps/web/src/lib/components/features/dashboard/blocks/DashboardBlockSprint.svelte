@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Select } from "$ui";
+  import { Select, CircularProgress } from "$ui";
   import { TextBlock } from '$common';
   import DashboardBlockWrapper from "./DashboardBlockWrapper.svelte";
   import { projects, getSprintStatById, getIdCurrentSprintByIdProject } from "$stores";
@@ -26,11 +26,31 @@
   {#snippet body()}
     <div class="d-block_sprint__body">
       {#if sprintStat}
-        <TextBlock text='Всего задач' value={sprintStat.tasksCount} />
-        <TextBlock text='Дней до окончания' value={sprintStat.daysToDeadline} icon='local:calendar' />
-        <div>{ sprintStat.percentComplete }</div>
-        <TextBlock text='Мои задачи' value={sprintStat.myTasksCount} />
-        <TextBlock text='Из них выполнено' value={sprintStat.myTasksCompleteCount} />
+        <TextBlock
+          text='Всего задач'
+          value={sprintStat.tasksCount}
+        />
+        <TextBlock
+          text='Дней до окончания'
+          value={sprintStat.daysToDeadline}
+          icon='local:calendar'
+        />
+        <div>
+          <div>Выполнение спринта</div>
+          <CircularProgress
+            value={sprintStat.percentComplete}
+            max={100}
+            text={`${sprintStat.percentComplete}%`}
+          />
+        </div>
+        <TextBlock
+          text='Мои задачи'
+          value={sprintStat.myTasksCount}
+        />
+        <TextBlock
+          text='Из них выполнено'
+          value={sprintStat.myTasksCompleteCount}
+        />
       {:else}
         <span class="d-block_sprint__no-data">Нет данных о спринте</span>
       {/if}
