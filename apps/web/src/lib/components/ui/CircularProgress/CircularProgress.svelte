@@ -9,6 +9,7 @@
 </script>
 
 <svg
+  class="circular-progress"
   viewBox="0 0 100 100"
   role="progressbar"
   aria-label="Выполнение"
@@ -43,14 +44,15 @@
 </svg>
 
 <style lang="postcss">
-  svg {
-    display: block;
-    width: 7rem;
-    max-width: 100%;
-  }
-
+.circular-progress {
+  display: block;
+  width: 7rem;
+  max-width: 100%;
+  
   text {
     fill: var(--color-text);
     font-weight: 700;
   }
+}
+
 </style>
